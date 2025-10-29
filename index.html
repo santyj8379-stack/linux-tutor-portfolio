@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Tutor Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Define custom colors */
+        :root {
+            --color-navy: #005691;
+            --color-accent-red: #B22222;
+        }
+        .bg-navy { background-color: var(--color-navy); }
+        .text-navy { color: var(--color-navy); }
+        .bg-accent-red { background-color: var(--color-accent-red); }
+        .text-accent-red { color: var(--color-accent-red); }
+        /* Set default font to Inter for clean, professional look */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom styling for the terminal simulation */
+        .terminal {
+            background-color: #1e1e1e;
+            color: #00ff00;
+            font-family: monospace;
+            padding: 1rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header Section -->
+    <header class="bg-navy shadow-lg">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+            <h1 class="text-4xl font-extrabold text-white tracking-tight">
+                Linux Terminal Efficiency Mastery
+            </h1>
+            <p class="mt-2 text-xl text-white/80">Expert Tutoring & Custom Scripting for Power Users</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto py-12 sm:px-6 lg:px-8">
+
+        <!-- Introduction & Value Proposition -->
+        <section class="bg-white p-8 rounded-xl shadow-xl mb-12">
+            <div class="grid md:grid-cols-3 gap-8 items-center">
+                <div class="md:col-span-2">
+                    <h2 class="text-3xl font-bold text-navy mb-4">Tired of Slow CLI Work?</h2>
+                    <p class="text-gray-600 mb-4 text-lg">
+                        We don't just teach commands; we teach **workflow optimization**. Move beyond manual navigation and repetitive typing to master true terminal efficiency. Our guides focus on scripting solutions that solve real-world system friction.
+                    </p>
+                    <a href="#services" class="inline-block px-6 py-3 bg-accent-red text-white font-semibold rounded-lg shadow-md hover:bg-red-700 transition duration-300">
+                        See Productivity Tiers
+                    </a>
+                </div>
+                <div class="md:col-span-1">
+                    <div class="terminal rounded-lg shadow-lg text-sm">
+                        <p class="text-yellow-400">$</p>
+                        <p class="text-green-400">it@server:~$ <span class="text-white">jump pro/src/config</span></p>
+                        <p class="text-yellow-400">Jumped to: /home/it/projects/pro/src/config</p>
+                        <p class="text-white">$</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Services -->
+        <section id="services" class="mb-12">
+            <h2 class="text-3xl font-bold text-navy mb-8 text-center">Core Expertise</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- Service 1: Custom Scripting -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-accent-red">
+                    <div class="text-3xl text-accent-red mb-3">⚙️</div>
+                    <h3 class="text-xl font-semibold text-navy mb-2">Custom Shell Scripting</h3>
+                    <p class="text-gray-600">Build personalized utilities (like `jump.sh`) to automate your most common, repetitive tasks and navigate your system instantly.</p>
+                </div>
+
+                <!-- Service 2: Security & Hardening -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-navy">
+                    <div class="text-3xl text-navy mb-3">🔒</div>
+                    <h3 class="text-xl font-semibold text-navy mb-2">Server Hardening Basics</h3>
+                    <p class="text-gray-600">Secure new deployments using UFW, SSH key authentication, and essential system monitoring tools like `htop` and `ncdu`.</p>
+                </div>
+
+                <!-- Service 3: Workflow Optimization -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-accent-red">
+                    <div class="text-3xl text-accent-red mb-3">⚡</div>
+                    <h3 class="text-xl font-semibold text-navy mb-2">Advanced Workflow</h3>
+                    <p class="text-gray-600">Master command-line editing shortcuts (`Ctrl+R`, `Alt+F`) and session management (`tmux`) for professional-grade speed and reliability.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="bg-navy p-8 rounded-xl shadow-xl text-center">
+            <h2 class="text-3xl font-bold text-white mb-4">Ready to Elevate Your Linux Skills?</h2>
+            <p class="text-white/90 mb-6 text-lg">
+                Your journey from terminal user to terminal master starts here. Contact me for a personalized session plan.
+            </p>
+            <p class="text-white font-semibold">
+                Email: tutor@linuxmastery.com | Phone: (555) 123-4567
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-12 py-6 bg-gray-200 text-center">
+        <p class="text-gray-600 text-sm">&copy; 2025 Linux Terminal Efficiency Mastery. Built for efficiency.</p>
+    </footer>
+
+</body>
+</html>
+
